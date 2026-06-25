@@ -91,10 +91,10 @@ End-to-end bird species identification system with an Android mobile app and a c
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=akashdeep-work&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashdeep-work&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=akashdeep-work&theme=tokyonight&hide_border=true"/>
